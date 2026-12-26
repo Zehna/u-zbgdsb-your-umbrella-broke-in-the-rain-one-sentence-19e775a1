@@ -1,0 +1,13 @@
+.env
+.env.*
+state
+state.*
+transcripts.tar.gz
+credentials
+*.key
+*.pem
+wallet.json
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
